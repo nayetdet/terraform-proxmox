@@ -24,13 +24,13 @@ variable "proxmox_insecure" {
 variable "vm_image_filename" {
   description = "Filename used to store the VM image in Proxmox"
   type        = string
-  default     = "ubuntu-26.04-server-cloudimg-amd64.qcow2"
+  default     = "ubuntu-24.04-server-cloudimg-amd64.img"
 }
 
 variable "vm_image_url" {
   description = "URL of the VM image"
   type        = string
-  default     = "https://cloud-images.ubuntu.com/releases/resolute/release/ubuntu-26.04-server-cloudimg-amd64.img"
+  default     = "https://cloud-images.ubuntu.com/releases/noble/release/ubuntu-24.04-server-cloudimg-amd64.img"
 }
 
 variable "container_image_filename" {
