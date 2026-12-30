@@ -1,7 +1,12 @@
 #SPDX-License-Identifier: MIT-0
 ---
+- name: Install Fastfetch PPA
+  ansible.builtin.apt_repository:
+    repo: ppa:zhangsongcui3371/fastfetch
+    state: present
+    update_cache: true
+
 - name: Install Fastfetch
   ansible.builtin.apt:
     name: fastfetch
     state: present
-    update_cache: true
